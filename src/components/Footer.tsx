@@ -84,6 +84,14 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="/#home-loans"
+                  className="text-sm text-white/80 transition-colors hover:text-white"
+                >
+                  Home Loan &amp; Financing Assistance
+                </Link>
+              </li>
             </ul>
           </div>
 

@@ -519,3 +519,76 @@ export const WORK_PROCESS = [
       "Comprehensive final inspection of structural finishes, fixtures, and details prior to formal project handover.",
   },
 ];
+
+export interface LoanServiceItem {
+  id: string;
+  number: string;
+  title: string;
+  description: string;
+  bestFor: string;
+}
+
+export const LOAN_SERVICES: LoanServiceItem[] = [
+  {
+    id: "fresh-home-loan",
+    number: "01",
+    title: "Fresh Home Loan",
+    description:
+      "Assistance with financing for purchasing or constructing a new home.",
+    bestFor: "New residential purchase or build",
+  },
+  {
+    id: "composite-loan",
+    number: "02",
+    title: "Composite Loan",
+    description:
+      "Financing assistance for land purchase and house construction.",
+    bestFor: "Plot acquisition & construction together",
+  },
+  {
+    id: "mortgage-loan",
+    number: "03",
+    title: "Mortgage Loan",
+    description: "Loan assistance against eligible property.",
+    bestFor: "Eligible residential or commercial assets",
+  },
+  {
+    id: "property-loan",
+    number: "04",
+    title: "Property Loan",
+    description:
+      "Financing solutions for eligible property-related requirements.",
+    bestFor: "Property expansion & related needs",
+  },
+  {
+    id: "home-construction-loan",
+    number: "05",
+    title: "Home Construction Loan",
+    description:
+      "Assistance with financing residential construction projects.",
+    bestFor: "Stage-wise build & development funding",
+  },
+];
+
+export const FINANCIAL_INSTITUTIONS = [
+  {
+    name: "CanFin Homes",
+    type: "Housing Finance Option",
+    monogram: "CF",
+  },
+  {
+    name: "LIC Housing Finance",
+    type: "Housing Finance Option",
+    monogram: "LH",
+  },
+  {
+    name: "Bajaj Finserv",
+    type: "Financial Institution Option",
+    monogram: "BF",
+  },
+  {
+    name: "Nationalized Banks",
+    type: "Public Sector Banking Options",
+    monogram: "NB",
+  },
+] as const;

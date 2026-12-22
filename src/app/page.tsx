@@ -19,6 +19,7 @@ import {
 import { SITE } from "@/lib/site";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { ProjectsGallery } from "@/components/ProjectsGallery";
+import { HomeLoanSection } from "@/components/HomeLoanSection";
 import { CtaBanner } from "@/components/CtaBanner";
 
 const SERVICE_ICONS = [Building2, Landmark, Compass, Sofa, ClipboardCheck];
@@ -394,7 +395,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. FINAL ENQUIRY CTA */}
+      {/* 7. HOME LOAN & PROPERTY FINANCING SERVICES */}
+      <HomeLoanSection />
+
+      {/* 8. FINAL ENQUIRY CTA */}
       <CtaBanner
         title="Ready to Plan Your Next Construction or Development Project?"
         description="Connect with RR CONSTRUCTIONS & DEVELOPERS in Horamavu, Bangalore on WhatsApp to discuss residential construction, architectural planning, property development, or interiors."
