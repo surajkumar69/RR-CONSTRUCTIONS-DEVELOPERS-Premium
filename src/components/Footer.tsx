@@ -1,6 +1,5 @@
 import React from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { MapPin, Phone, ArrowUpRight } from "lucide-react";
 import { NAV_LINKS, SITE } from "@/lib/site";
 import { SERVICES } from "@/data/content";
@@ -11,53 +10,47 @@ export function Footer() {
 
   return (
     <footer className="bg-navy-dark text-white">
-      {/* Main Footer Grid */}
       <div className="mx-auto max-w-7xl px-5 sm:px-8 pt-16 pb-12">
         <div className="grid gap-12 lg:grid-cols-12">
-          {/* Brand Column */}
+          {/* Brand Column with Large Complete Logo */}
           <div className="lg:col-span-4 space-y-6">
             <Link
               href="/"
-              className="inline-flex items-center rounded-lg bg-white px-4 py-2.5 shadow-sm"
+              className="inline-block rounded-xl bg-white px-5 py-3 shadow-md transition-transform duration-200 hover:scale-[1.01]"
               aria-label={`${SITE.name} — Home`}
             >
-              <div className="relative h-14 w-36">
-                <Image
-                  src={SITE.logoPath}
-                  alt={`${SITE.name} logo`}
-                  fill
-                  loading="lazy"
-                  sizes="144px"
-                  className="object-contain"
-                />
-              </div>
+              <img
+                src={SITE.logoPath}
+                alt={`${SITE.name} — ${SITE.tagline}`}
+                width={1024}
+                height={576}
+                loading="lazy"
+                className="h-[96px] sm:h-[112px] w-auto object-contain"
+              />
             </Link>
-            <div className="space-y-3">
-              <p className="text-xs font-semibold tracking-[0.22em] text-white/75 uppercase">
-                {SITE.tagline}
-              </p>
-              <p className="text-sm leading-relaxed text-white/75 max-w-sm">
-                Serving Horamavu and Bangalore with disciplined architectural
-                planning, dependable residential construction, and refined modern
-                home interiors.
-              </p>
-            </div>
+
+            <p className="text-sm leading-relaxed text-white/75 max-w-sm">
+              Residential construction, property &amp; layout development,
+              architectural planning, interior design, and project management
+              serving Horamavu and Bangalore.
+            </p>
+
             <div>
               <a
                 href={SITE.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 rounded-md bg-[#25D366] px-5 py-3 text-sm font-semibold text-[#062112] shadow-sm transition-all duration-200 hover:bg-[#2be06f] hover:shadow-md active:scale-[0.98]"
+                className="inline-flex items-center gap-2.5 rounded-md bg-[#25D366] px-5 py-3 text-sm font-bold text-[#062112] shadow-sm transition-all duration-200 hover:bg-[#2be06f] hover:shadow-md active:scale-[0.98]"
               >
                 <WhatsAppIcon className="h-4 w-4" />
-                <span>Chat on WhatsApp</span>
+                <span>WhatsApp Enquiry</span>
                 <ArrowUpRight className="h-4 w-4" />
               </a>
             </div>
           </div>
 
-          {/* Quick Links */}
-          <div className="lg:col-span-2 sm:col-span-1 space-y-4">
+          {/* Navigation */}
+          <div className="lg:col-span-2 space-y-4">
             <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/60">
               Company
             </h3>
@@ -75,8 +68,8 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Services Links */}
-          <div className="lg:col-span-3 sm:col-span-1 space-y-4">
+          {/* Services */}
+          <div className="lg:col-span-3 space-y-4">
             <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/60">
               Services
             </h3>
@@ -107,7 +100,7 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <Phone className="h-4 w-4 mt-0.5 shrink-0 text-white/60" />
                 <div className="space-y-1">
-                  <p className="font-medium text-white">{SITE.phone}</p>
+                  <p className="font-semibold text-white">{SITE.phone}</p>
                   <p className="text-white/75 text-xs">Alt: {SITE.altPhone}</p>
                 </div>
               </li>
@@ -119,7 +112,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="text-white/90 underline underline-offset-4 decoration-white/30 hover:decoration-[#25D366] hover:text-white transition-colors"
                 >
-                  WhatsApp Primary Enquiry
+                  Chat on WhatsApp
                 </a>
               </li>
             </ul>
@@ -133,7 +126,9 @@ export function Footer() {
           <p>
             © {year} {SITE.name}. All rights reserved.
           </p>
-          <p>{SITE.location}</p>
+          <p>
+            {SITE.tagline} • {SITE.shortLocation}
+          </p>
         </div>
       </div>
     </footer>

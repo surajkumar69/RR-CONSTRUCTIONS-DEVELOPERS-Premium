@@ -3,6 +3,7 @@ export interface ServiceItem {
   slug: string;
   number: string;
   title: string;
+  tagline: string;
   shortDescription: string;
   fullDescription: string;
   image: string;
@@ -13,107 +14,186 @@ export interface ServiceItem {
 
 export const SERVICES: ServiceItem[] = [
   {
-    id: "house-design-planning",
-    slug: "house-design-planning",
+    id: "residential-construction",
+    slug: "residential-construction",
     number: "01",
-    title: "House Design & Planning",
+    title: "Residential Construction",
+    tagline: "Homes, Villas & Multi-Storey Buildings",
     shortDescription:
-      "Thoughtful architectural layouts balancing natural light, ventilation, Vaastu sensibility, and efficient spatial flow for Bangalore plots.",
+      "End-to-end residential execution ranging from independent houses and luxury villas to apartments and multi-storey buildings.",
     fullDescription:
-      "Every enduring residence starts with a disciplined plan. Our architectural planning process translates your plot dimensions, family lifestyle, and long-term vision into clear 2D floor plans, structural coordination drawings, and realistic 3D exterior elevations before construction begins.",
-    image: "/images/service-planning.jpg",
+      "From site preparation and reinforced concrete structural framing to complete civil construction and architectural finishing, we deliver dependable residential builds tailored to Bangalore plots and urban lifestyles. Every stage is structured around clear drawings, durable materials, and clean workmanship.",
+    image: "/images/service-construction.jpg",
     imageAlt:
-      "Architectural desk with residential 2D floor plans, blueprints, and 3D modern house elevation",
+      "Multi-storey residential building under active precision RCC construction in Bangalore (illustrative visual)",
     highlights: [
-      "Modern architectural designs",
-      "Residential floor plans",
-      "Custom home planning",
-      "2D and 3D house designs",
+      "Independent house construction",
+      "Luxury villa construction",
+      "Duplex house construction",
+      "Apartment construction",
+      "Multi-storey residential buildings",
+      "Turnkey construction projects",
+      "Complete civil construction",
+      "Structural construction and finishing",
     ],
     deliverables: [
-      "Site measurement & orientation review",
-      "Optimized 2D floor plans with space utilization",
-      "Photorealistic 3D exterior elevation views",
-      "Structural & working drawing coordination",
-      "Material, facade & lighting direction",
+      "Site excavation, foundation & RCC structural frame",
+      "Precision blockwork, plastering & waterproofing",
+      "Plumbing, electrical & concealed utility infrastructure",
+      "Flooring, facade cladding, railings & exterior finishes",
+      "Handover inspection across structural & finishing scopes",
     ],
   },
   {
-    id: "house-construction",
-    slug: "house-construction",
+    id: "real-estate-property-development",
+    slug: "real-estate-property-development",
     number: "02",
-    title: "House Construction",
+    title: "Real Estate & Property Development",
+    tagline: "Residential Layouts & Large-Scale Projects",
     shortDescription:
-      "End-to-end residential execution built with quality materials, disciplined site supervision, and dependable engineering standards.",
+      "Planned residential property development, land & layout infrastructure, and end-to-end project consulting across Bangalore.",
     fullDescription:
-      "From excavation and reinforced concrete framing to precision masonry, waterproofing, electrical, plumbing, and exterior finishing, we deliver complete residential construction solutions across Horamavu and Bangalore with clarity at every milestone.",
-    image: "/images/service-construction.jpg",
+      "Beyond individual residences, our development capabilities address land planning, residential layouts, infrastructure coordination, and complete residential project execution. We help landowners and stakeholders shape sustainable, well-planned developments built for long-term value.",
+    image: "/images/service-land-development.jpg",
     imageAlt:
-      "Modern independent house under precision RCC construction in Bangalore under clear sky",
+      "Aerial view of a planned residential layout and land development with wide avenues and landscaped park in Bangalore (illustrative visual)",
     highlights: [
-      "Residential construction",
-      "Independent house construction",
-      "Modern home construction",
-      "Complete construction solutions",
+      "Residential property development",
+      "Land development",
+      "Residential layout development",
+      "Building and infrastructure development",
+      "Development of residential projects",
+      "End-to-end project planning and execution",
+      "Property development consulting",
     ],
     deliverables: [
-      "Foundation, RCC framework & structural engineering",
-      "Precision blockwork, plastering & waterproofing",
-      "Plumbing, electrical & concealed utility routing",
-      "Flooring, facade cladding, railings & exterior paint",
-      "Regular site progress updates & quality checks",
+      "Site feasibility & development concept direction",
+      "Layout planning with road, park & utility geometry",
+      "Phased residential project planning & coordination",
+      "Building envelope & infrastructure execution support",
+      "Stakeholder consultation aligned to local site conditions",
+    ],
+  },
+  {
+    id: "architectural-design-planning",
+    slug: "architectural-design-planning",
+    number: "03",
+    title: "Architectural Design & Planning",
+    tagline: "Modern Elevations, 2D Plans & 3D Views",
+    shortDescription:
+      "Thoughtful architectural concepts, residential floor plans, structural planning, and photorealistic 2D/3D elevation designs.",
+    fullDescription:
+      "Every lasting structure begins with intelligent planning. We translate plot dimensions, orientation, ventilation, and lifestyle goals into well-proportioned architectural drawings, structural plans, and realistic 3D elevations so you can visualize your project with clarity before construction begins.",
+    image: "/images/service-planning.jpg",
+    imageAlt:
+      "Architectural planning studio desk with 2D floor plans and 3D residential elevation renders (illustrative visual)",
+    highlights: [
+      "Modern architectural design",
+      "Residential floor plans",
+      "2D and 3D elevation designs",
+      "Structural planning",
+      "Space planning",
+      "Customized home designs",
+    ],
+    deliverables: [
+      "Plot measurement, daylighting & ventilation study",
+      "Optimized 2D floor plans & spatial zoning",
+      "Photorealistic 3D exterior elevation visualizations",
+      "Structural & working drawing coordination",
+      "Facade material, texture & lighting direction",
     ],
   },
   {
     id: "interior-design",
     slug: "interior-design",
-    number: "03",
+    number: "04",
     title: "Interior Design",
+    tagline: "Homes, Kitchens & Contemporary Offices",
     shortDescription:
-      "Refined contemporary interiors crafted for everyday warmth, smart storage, balanced lighting, and cohesive home finishes.",
+      "Cohesive luxury interiors covering living rooms, bedrooms, modular kitchens, modern office spaces, and complete execution.",
     fullDescription:
-      "Our interior design work completes the architectural story inside your home. We craft bespoke living rooms, restful bedrooms, ergonomic modular kitchens, and cohesive whole-home interiors tailored to your taste, functionality needs, and maintenance preferences.",
+      "Our interior design division extends architectural discipline indoors—crafting warm, uncluttered living rooms, calm bedrooms, ergonomic modular kitchens, and sharp office interiors. Every material, cabinet profile, and lighting layer is chosen for everyday comfort and lasting durability.",
     image: "/images/service-interiors.jpg",
     imageAlt:
-      "Contemporary luxury Bangalore open-plan living and dining interior with Italian marble and navy accents",
+      "Contemporary luxury open-plan living and dining interior in Bangalore with marble floors and navy accents (illustrative visual)",
     highlights: [
-      "Living room interiors",
+      "Luxury home interiors",
+      "Modular kitchen",
+      "Living room design",
       "Bedroom interiors",
-      "Modular kitchen designs",
-      "Complete home interiors",
+      "Office interiors",
+      "Complete interior execution",
     ],
     deliverables: [
+      "Space planning, mood boards & material curation",
       "Living room feature walls, TV units & false ceilings",
-      "Custom modular kitchens with quartz countertops",
-      "Floor-to-ceiling wardrobes & bedroom styling",
-      "Warm cove, pendant & architectural lighting layouts",
-      "End-to-end material selection & site finishing",
+      "Custom modular kitchens with quartz surfaces & hardware",
+      "Wardrobes, bedroom paneling & lighting compositions",
+      "Modern office workstations, partitions & site execution",
+    ],
+  },
+  {
+    id: "project-management",
+    slug: "project-management",
+    number: "05",
+    title: "Project Management",
+    tagline: "Planning, Supervision & Quality Monitoring",
+    shortDescription:
+      "Structured construction planning, site supervision, trade coordination, quality monitoring, and clear progress tracking.",
+    fullDescription:
+      "Complex residential and commercial developments require steady coordination on the ground. Our project management framework keeps drawings, site teams, materials, quality checks, and stage-wise progress aligned—reducing surprises and keeping stakeholders informed at every phase.",
+    image: "/images/service-project-management.jpg",
+    imageAlt:
+      "Civil engineers reviewing blueprints and coordinating quality checks at a residential construction site in Bangalore (illustrative visual)",
+    highlights: [
+      "Construction project planning",
+      "Site supervision",
+      "Construction coordination",
+      "Quality monitoring",
+      "Project execution management",
+      "Timely project progress tracking",
+    ],
+    deliverables: [
+      "Stage-wise execution sequencing & site scheduling",
+      "Dedicated on-site supervision & vendor coordination",
+      "Material, curing & workmanship quality monitoring",
+      "Issue resolution across civil, MEP & finishing trades",
+      "Regular stakeholder walkthroughs & progress updates",
     ],
   },
 ];
 
 export type ProjectCategory =
   | "All"
+  | "Residential Projects"
+  | "Luxury Villas"
   | "Independent Houses"
-  | "Residential Buildings"
-  | "Interiors"
-  | "Modular Kitchens";
+  | "Apartment Developments"
+  | "Commercial Developments"
+  | "Interior Projects";
 
 export const PROJECT_CATEGORIES: ProjectCategory[] = [
   "All",
+  "Residential Projects",
+  "Luxury Villas",
   "Independent Houses",
-  "Residential Buildings",
-  "Interiors",
-  "Modular Kitchens",
+  "Apartment Developments",
+  "Commercial Developments",
+  "Interior Projects",
 ];
 
 export interface ProjectItem {
   id: string;
+  slug: string;
   title: string;
   category: Exclude<ProjectCategory, "All">;
   location: string;
   scope: string;
+  typology: string;
+  statusLabel: string;
   summary: string;
+  overview: string;
+  designHighlights: string[];
   image: string;
   imageAlt: string;
   featured: boolean;
@@ -121,177 +201,321 @@ export interface ProjectItem {
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: "horamavu-duplex-villa",
+    id: "urban-ridge-residences",
+    slug: "urban-ridge-residences",
+    title: "Integrated Residential Masterplan",
+    category: "Residential Projects",
+    location: "Bangalore, Karnataka (Sample Concept)",
+    scope: "Masterplanning • Residential Development • Infrastructure",
+    typology: "Gated Villas & Multi-Storey Towers",
+    statusLabel: "Illustrative Concept",
+    summary:
+      "A contemporary mixed-scale residential enclave pairing multi-storey sky-garden towers with cantilevered private villas around a landscaped reflecting courtyard.",
+    overview:
+      "This illustrative architectural concept demonstrates large-scale residential development planning tailored for Bangalore's climate and urban growth corridors. Wide internal boulevards, shaded pedestrian promenades, terraced greenery, and disciplined massing unify high-rise residences and low-rise villa clusters into one cohesive community vision.",
+    designHighlights: [
+      "Balanced mix of multi-storey apartments and cantilevered villas",
+      "Central landscaped courtyard with reflecting water feature",
+      "Deep recessed balconies and lush planted facade ledges",
+      "Coordinated internal roads, lighting, and green buffers",
+    ],
+    image: "/images/hero-development.jpg",
+    imageAlt:
+      "Twilight aerial-eye-level visualization of an integrated modern residential apartment and villa development in Bangalore",
+    featured: true,
+  },
+  {
+    id: "horamavu-signature-villa",
+    slug: "horamavu-signature-villa",
+    title: "Cantilevered Twilight Villa",
+    category: "Luxury Villas",
+    location: "North-East Bangalore (Sample Concept)",
+    scope: "Architectural Design • Turnkey Villa Construction",
+    typology: "Contemporary Luxury Villa",
+    statusLabel: "Illustrative Concept",
+    summary:
+      "A sculpted luxury villa combining white architectural stucco, dark slate cantilevered planes, warm teak wood soffits, and floor-to-ceiling glazing opening onto private gardens.",
+    overview:
+      "Designed as an expressive modern luxury villa concept, this residence emphasizes bold horizontal geometry, deep shaded overhangs suited to Bangalore weather, and seamless indoor-outdoor living. Warm timber soffits soften crisp concrete lines while extensive glazing brings calm evening glow to the landscaped garden.",
+    designHighlights: [
+      "Dramatic cantilevered concrete volumes with slate cladding trim",
+      "Warm teak wood soffit ceilings across balconies and terraces",
+      "Floor-to-ceiling low-emissivity glazing with glass balustrades",
+      "Integrated landscape lighting and reflecting entry court",
+    ],
+    image: "/images/hero-architecture.jpg",
+    imageAlt:
+      "Modern luxury cantilevered residential villa in Bangalore at twilight with warm interior glow",
+    featured: true,
+  },
+  {
+    id: "horamavu-duplex-residence",
+    slug: "horamavu-duplex-residence",
     title: "Modern Duplex Residence",
     category: "Independent Houses",
-    location: "Horamavu, Bangalore",
-    scope: "Architecture • Turnkey Construction",
+    location: "Horamavu Area, Bangalore (Sample Concept)",
+    scope: "2D/3D Planning • Independent House Construction",
+    typology: "G+2 Independent Duplex House",
+    statusLabel: "Illustrative Concept",
     summary:
-      "A three-level independent residence featuring crisp white plaster volumes, dark charcoal stone cladding, tempered glass balustrades, and a pergola terrace built for Bangalore mornings.",
+      "A crisp three-level independent duplex combining white plaster massing, charcoal stone cladding, tempered glass railings, and a shaded steel terrace pergola.",
+    overview:
+      "Tailored for compact urban Bangalore plots, this illustrative independent house concept maximizes natural daylight, cross-ventilation, and privacy. A clean compound gate, natural granite driveway, planted balcony troughs, and a rooftop pergola terrace turn the entire footprint into comfortable family living space.",
+    designHighlights: [
+      "Efficient multi-floor planning suited to urban Bangalore plots",
+      "Charcoal natural stone cladding paired with bright white stucco",
+      "Shaded steel pergola terrace designed for outdoor gatherings",
+      "Secure compound wall, teak entrance door & granite pavers",
+    ],
     image: "/images/project-villa-horamavu.jpg",
     imageAlt:
-      "Modern 3-floor independent duplex house in Horamavu Bangalore with white facade and dark stone cladding",
+      "Modern 3-floor independent duplex house concept with white plaster and dark stone cladding",
     featured: true,
   },
   {
-    id: "contemporary-corner-residence",
-    title: "Minimalist Courtyard House",
-    category: "Independent Houses",
-    location: "East Bangalore",
-    scope: "2D/3D Planning • Construction",
+    id: "skyline-boutique-apartments",
+    slug: "skyline-boutique-apartments",
+    title: "Timber-Louver Apartment Development",
+    category: "Apartment Developments",
+    location: "East Bangalore (Sample Concept)",
+    scope: "Elevation Design • Multi-Storey Construction",
+    typology: "G+3 Boutique Apartment Building",
+    statusLabel: "Illustrative Concept",
     summary:
-      "A contemporary independent home anchored by a warmly lit double-height corner glaze, slate architectural framing, and a textured natural stone compound wall.",
-    image: "/images/project-contemporary-house.jpg",
-    imageAlt:
-      "Minimalist contemporary independent Indian house exterior at blue hour dusk with glowing corner glass window",
-    featured: true,
-  },
-  {
-    id: "boutique-residential-building",
-    title: "Urban Boutique Apartments",
-    category: "Residential Buildings",
-    location: "North-East Bangalore",
-    scope: "Elevation Design • Construction",
-    summary:
-      "A G+3 residential development combining vertical timber louvers, cantilevered concrete slabs, glass balcony railings, and warm dusk architectural lighting.",
+      "A refined multi-storey apartment development blending vertical timber privacy louvers, dark-trimmed cantilevered slabs, planted glass balconies, and warm recessed dusk lighting.",
+    overview:
+      "This apartment development visualization illustrates how mid-rise residential buildings in Bangalore can achieve architectural permanence and curb appeal. Vertical wooden screening provides natural sun shading and privacy, while continuous slab edges and trailing balcony greenery unify the urban facade.",
+    designHighlights: [
+      "Architectural vertical louvers for sun control and visual privacy",
+      "Clean cantilevered floor plates framed in dark slate trim",
+      "Planted glass balconies with integrated warm cove lighting",
+      "Structured ground-level arrival, parking & boundary landscaping",
+    ],
     image: "/images/project-luxury-residence.jpg",
     imageAlt:
-      "Contemporary luxury G+3 boutique residential building elevation in Bangalore with wooden louvers and glass balconies",
+      "Contemporary G+3 boutique apartment development elevation with wooden louvers and glass balconies",
     featured: true,
   },
   {
-    id: "contemporary-living-room",
-    title: "Contemporary Living Lounge",
-    category: "Interiors",
-    location: "Horamavu, Bangalore",
-    scope: "Living Room Interiors • Lighting",
+    id: "metro-commercial-plaza",
+    slug: "metro-commercial-plaza",
+    title: "Contemporary Commercial Plaza",
+    category: "Commercial Developments",
+    location: "Bangalore Corridor (Sample Concept)",
+    scope: "Commercial Architecture • Development & Execution",
+    typology: "Mid-Rise Commercial & Mixed-Use",
+    statusLabel: "Illustrative Concept",
     summary:
-      "An airy modern living room finished in light grey Italian marble, fluted walnut TV paneling, layered cove lighting, and calm slate-and-navy upholstery accents.",
+      "A modern commercial and mixed-use development defined by crisp architectural concrete fins, full-height curtain glazing, dark steel mullions, and a landscaped granite plaza.",
+    overview:
+      "Positioned to showcase commercial and mixed-use development capability, this concept balances efficient floor-plate planning with a disciplined corporate facade. Vertical sun-shading fins articulate the glass envelope while the shaded entry plaza creates a welcoming civic edge along Bangalore's arterial roads.",
+    designHighlights: [
+      "High-visibility glazed facade framed by vertical concrete fins",
+      "Charcoal grey steel mullions aligned to brand color discipline",
+      "Accessible landscaped granite plaza with tropical planting",
+      "Clean structural grid suited for offices and boutique retail",
+    ],
+    image: "/images/project-commercial-development.jpg",
+    imageAlt:
+      "Contemporary mid-rise commercial glass and concrete building development in Bangalore at dusk",
+    featured: true,
+  },
+  {
+    id: "greenfield-plotted-layout",
+    slug: "greenfield-plotted-layout",
+    title: "Planned Residential Layout",
+    category: "Residential Projects",
+    location: "North Bangalore Outskirts (Sample Concept)",
+    scope: "Land Development • Layout & Infrastructure",
+    typology: "Plotted Residential Community",
+    statusLabel: "Illustrative Concept",
+    summary:
+      "A thoughtfully organized plotted residential layout featuring wide tree-lined avenues, granite walkways, underground utility readiness, and a landscaped central park.",
+    overview:
+      "Demonstrating land and layout development standards, this aerial concept prioritizes orderly plot geometry, durable road and footpath infrastructure, and generous shared green space. A central community park with walking loops and shaded seating forms the social anchor of the neighborhood.",
+    designHighlights: [
+      "Wide asphalt boulevards with granite-paved pedestrian sidewalks",
+      "Cleanly demarcated residential villa plots with boundary walls",
+      "Landscaped central park with shaded pavilions and walking tracks",
+      "Planned street lighting and organized utility corridors",
+    ],
+    image: "/images/service-land-development.jpg",
+    imageAlt:
+      "Aerial golden-hour view of a planned residential layout with tree-lined roads and central park in Bangalore",
+    featured: false,
+  },
+  {
+    id: "minimalist-courtyard-home",
+    slug: "minimalist-courtyard-home",
+    title: "Minimalist Courtyard House",
+    category: "Independent Houses",
+    location: "East Bangalore (Sample Concept)",
+    scope: "Architectural Planning • Civil Construction",
+    typology: "Modern Independent Residence",
+    statusLabel: "Illustrative Concept",
+    summary:
+      "An understated independent home anchored by a dramatic double-height corner glaze, slate-and-white geometric volumes, and a textured natural stone compound wall.",
+    overview:
+      "Crafted around calm proportion and natural materials, this independent house concept uses a double-height corner window to draw golden evening warmth outward and flood the living area with daylight. Clean structural reveals and low-maintenance stone boundaries reinforce timeless urban elegance.",
+    designHighlights: [
+      "Signature double-height glazed corner anchoring the facade",
+      "Bold contrast between white plaster and slate charcoal volumes",
+      "Textured stone boundary wall with horizontal slat metal gate",
+      "Layered landscape uplighting along tropical perimeter shrubs",
+    ],
+    image: "/images/project-contemporary-house.jpg",
+    imageAlt:
+      "Minimalist contemporary independent house at blue hour with glowing double-height corner glass window",
+    featured: false,
+  },
+  {
+    id: "walnut-marble-living",
+    slug: "walnut-marble-living",
+    title: "Contemporary Living Lounge",
+    category: "Interior Projects",
+    location: "Horamavu Area, Bangalore (Sample Concept)",
+    scope: "Living Room Interiors • Lighting • Finishes",
+    typology: "Residential Interior Design",
+    statusLabel: "Illustrative Concept",
+    summary:
+      "A spacious living lounge combining light grey Italian marble, bookmatched marble and fluted walnut TV paneling, layered cove ceilings, and deep navy upholstery accents.",
+    overview:
+      "This interior visualization reflects a composed, enduring approach to contemporary Indian living spaces. Fluted walnut millwork adds tactile warmth against polished stone, while concealed warm cove illumination and generous sheer curtains maintain a calm, airy atmosphere from morning to evening.",
+    designHighlights: [
+      "Bookmatched white marble feature wall framed in fluted walnut",
+      "Suspended low-profile TV console with subtle brass inlay trim",
+      "Light grey Italian marble flooring for seamless spaciousness",
+      "Layered false ceiling with recessed warm architectural lighting",
+    ],
     image: "/images/project-living-room.jpg",
     imageAlt:
-      "Modern Indian living room interior with marble flooring, fluted walnut TV unit, and navy blue accents",
+      "Modern Indian living room interior with marble floor, fluted walnut TV wall, and deep navy accents",
     featured: true,
   },
   {
-    id: "modern-modular-kitchen",
-    title: "Matte Handleless Kitchen",
-    category: "Modular Kitchens",
-    location: "Kalkere, Bangalore",
-    scope: "Modular Kitchen • Storage Design",
+    id: "navy-island-kitchen",
+    slug: "navy-island-kitchen",
+    title: "Matte Handleless Modular Kitchen",
+    category: "Interior Projects",
+    location: "Kalkere Area, Bangalore (Sample Concept)",
+    scope: "Modular Kitchen • Storage & Lighting",
+    typology: "Custom Residential Kitchen",
+    statusLabel: "Illustrative Concept",
     summary:
-      "A clean handleless Indian modular kitchen pairing matte white upper cabinets, slate lower units, a deep navy breakfast island base, quartz counters, and integrated LED lighting.",
+      "A symmetrical handleless modular kitchen uniting matte white wall units, slate grey lower cabinets, a deep navy breakfast island, white quartz counters, and built-in appliances.",
+    overview:
+      "Engineered for both refined aesthetics and everyday Indian cooking practicality, this kitchen layout pairs clean handleless cabinetry with durable quartz worktops, a tall appliance tower, and generous natural light from a full-height side window.",
+    designHighlights: [
+      "Handleless matte white upper and dark slate lower cabinetry",
+      "Waterfall white quartz island anchored in deep navy blue",
+      "Integrated oven, microwave & stainless steel chimney recess",
+      "Warm under-cabinet LED task lighting across prep zones",
+    ],
     image: "/images/project-modular-kitchen.jpg",
     imageAlt:
-      "Contemporary Indian modular kitchen with matte white cabinets, dark grey base units, and navy breakfast island",
-    featured: true,
+      "Contemporary Indian modular kitchen with matte white cabinets, dark grey units, and navy breakfast island",
+    featured: false,
   },
   {
-    id: "open-plan-dining-lounge",
-    title: "Open-Plan Living & Dining",
-    category: "Interiors",
-    location: "Kalyan Nagar, Bangalore",
-    scope: "Complete Home Interiors • Finishes",
+    id: "open-plan-dining-suite",
+    slug: "open-plan-dining-suite",
+    title: "Open-Plan Living & Dining Suite",
+    category: "Interior Projects",
+    location: "Kalyan Nagar Area, Bangalore (Sample Concept)",
+    scope: "Complete Home Interiors • Execution",
+    typology: "Full Residence Interior Concept",
+    statusLabel: "Illustrative Concept",
     summary:
-      "A cohesive open-plan living and dining interior crafted with polished light grey Italian marble, fluted walnut wall paneling, sculptural pendant lighting, and a sunlit balcony retreat.",
+      "A connected living and dining interior framed by tall balcony glazing, fluted timber columns, marble floors, sculptural brass lighting, and cohesive navy-and-grey soft furnishings.",
+    overview:
+      "Designed to showcase complete turnkey interior execution, this open-plan suite flows effortlessly between formal seating, dining, and tropical balcony views. Consistent wall paneling, aligned ceiling coves, and restrained material tones unify the entire residence.",
+    designHighlights: [
+      "Seamless open-plan flow linking living, dining & balcony",
+      "Fluted walnut architectural paneling anchoring transition walls",
+      "Sculptural glass-and-brass pendant lighting over dining zone",
+      "Cohesive palette of white, light grey stone, timber & navy",
+    ],
     image: "/images/service-interiors.jpg",
     imageAlt:
-      "Contemporary open-plan living and dining interior in Bangalore with marble flooring, fluted walnut paneling, and navy sofa accents",
-    featured: true,
+      "Open-plan contemporary living and dining interior in Bangalore with marble flooring and navy accents",
+    featured: false,
   },
 ];
 
 export const WHY_CHOOSE_US = [
   {
     number: "01",
-    title: "Integrated Design & Build",
+    title: "Quality Construction",
     description:
-      "Seamless coordination between architectural planning, structural construction, and home interiors under one responsible team.",
+      "Disciplined structural execution, well-specified materials, and systematic site supervision built for enduring residential and commercial performance.",
   },
   {
     number: "02",
-    title: "Uncompromising Material Quality",
+    title: "Modern Architectural Designs",
     description:
-      "Carefully specified concrete grades, steel, masonry, waterproofing systems, and interior hardware chosen for decades of durability.",
+      "Clean contemporary elevations, smart spatial geometry, and practical layouts shaped for Bangalore's climate, plot dimensions, and daylighting.",
   },
   {
     number: "03",
-    title: "Transparent Planning",
+    title: "Professional Project Planning",
     description:
-      "Clear stage-wise drawings, honest communication, and documented scope decisions so you always know what is being built.",
+      "Structured 2D floor plans, 3D elevation previews, and organized stage-wise workflows so every decision is clear before execution begins.",
   },
   {
     number: "04",
-    title: "Bangalore Plot Expertise",
+    title: "Attention to Detail",
     description:
-      "Practical knowledge of Horamavu and Bangalore residential plots, setbacks, ventilation, daylighting, and urban facade design.",
+      "Precision across masonry lines, waterproofing, electrical alignment, joinery, facade finishes, and interior lighting compositions.",
   },
   {
     number: "05",
-    title: "Dedicated Site Supervision",
+    title: "Reliable Construction Solutions",
     description:
-      "Consistent engineering oversight at every stage—from excavation and bar bending to plastering, curing, and final paint.",
+      "Straightforward guidance and practical engineering tailored to independent houses, villas, apartments, layouts, and property developments.",
   },
   {
     number: "06",
-    title: "Refined Finishing Standards",
+    title: "Customer-Focused Approach",
     description:
-      "Sharp tile alignments, clean electrical geometry, smooth wall finishes, and custom interiors that feel crafted rather than rushed.",
+      "Responsive communication—especially over WhatsApp—keeping homeowners and project stakeholders informed and confident at every milestone.",
+  },
+  {
+    number: "07",
+    title: "Complete Project Coordination",
+    description:
+      "Unified oversight connecting architecture, structural work, civil construction, site management, and interior execution under one coordinated vision.",
   },
 ];
 
 export const WORK_PROCESS = [
   {
     step: "01",
-    title: "Consultation & Site Study",
+    title: "Consultation & Site Review",
     description:
-      "We discuss your plot, lifestyle requirements, timeline, and vision over WhatsApp or an on-site visit in Bangalore.",
+      "We discuss your land, residential or commercial vision, functional priorities, and scope expectations via WhatsApp or a site visit in Bangalore.",
   },
   {
     step: "02",
-    title: "Planning & 3D Design",
+    title: "Concept, Planning & 3D Design",
     description:
-      "Creation of tailored 2D residential floor plans, structural layout coordination, and realistic 3D elevation previews.",
+      "Preparation of tailored 2D floor plans, structural layout coordination, and photorealistic 3D elevations for informed decision-making.",
   },
   {
     step: "03",
-    title: "Structural Construction",
+    title: "Structural & Civil Execution",
     description:
-      "Disciplined foundation, RCC framework, blockwork, curing, plumbing, and electrical execution with regular quality checks.",
+      "Disciplined site execution covering excavation, RCC framework, blockwork, curing, waterproofing, plumbing, and electrical infrastructure.",
   },
   {
     step: "04",
-    title: "Interiors & Finishing",
+    title: "Finishing & Interior Integration",
     description:
-      "Precision flooring, modular kitchen installation, wardrobes, false ceilings, lighting, painting, and exterior detailing.",
+      "Coordinated facade detailing, flooring, modular kitchens, wardrobes, false ceilings, lighting, and interior spaces.",
   },
   {
     step: "05",
-    title: "Quality Inspection & Handover",
+    title: "Quality Review & Handover",
     description:
-      "Thorough final walkthrough of every room, fixture, and finish before handing over the keys to your completed home.",
-  },
-];
-
-export const TESTIMONIALS = [
-  {
-    quote:
-      "From our initial 2D floor plan revisions to the final facade finish, the team kept every stage clear and well-supervised. Seeing the house match the 3D design gave our family complete confidence.",
-    name: "Ramesh K.",
-    location: "Horamavu, Bangalore",
-    project: "Independent Duplex Residence",
-  },
-  {
-    quote:
-      "What stood out most was their attention to practical space and finish quality. Our living room, false ceiling, and modular kitchen feel cohesive, bright, and genuinely built for daily family use.",
-    name: "Priya & Santosh N.",
-    location: "Kalkere, Bangalore",
-    project: "Full Home Interiors & Kitchen",
-  },
-  {
-    quote:
-      "Managing a residential build while working full-time can be stressful, but RR Constructions & Developers gave us steady updates and clean workmanship throughout the entire construction cycle.",
-    name: "Mahesh V.",
-    location: "Kalyan Nagar, Bangalore",
-    project: "Residential Construction",
+      "Comprehensive final inspection of structural finishes, fixtures, and details prior to formal project handover.",
   },
 ];

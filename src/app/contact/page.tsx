@@ -17,7 +17,7 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="Contact Us"
         title="Start Your Project Conversation"
-        description="Connect with RR CONSTRUCTIONS & DEVELOPERS for house design & planning, residential construction, or complete home interiors in Horamavu and across Bangalore."
+        description="Connect with RR CONSTRUCTIONS & DEVELOPERS for residential & commercial construction, property development, architectural planning, interiors, or project management in Bangalore."
         currentPage="Contact"
       />
 

@@ -21,25 +21,26 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   title: {
-    default: `${SITE.name} | House Construction, Planning & Interiors in Bangalore`,
+    default: `${SITE.name} | Construction, Real Estate Development & Architecture in Bangalore`,
     template: `%s | ${SITE.name}`,
   },
   description:
-    "RR CONSTRUCTIONS & DEVELOPERS — Trusted residential construction, 2D/3D house design & planning, and modern interior design company in Horamavu, Bangalore, Karnataka. BUILD • PLAN • GROW.",
+    "RR CONSTRUCTIONS & DEVELOPERS — Residential construction, luxury villas, apartment & property development, architectural design & planning, interior design, and project management in Horamavu, Bangalore, Karnataka. BUILD • PLAN • GROW.",
   keywords: [
     "RR Constructions and Developers",
-    "construction company in Horamavu",
-    "house construction Bangalore",
-    "house design and planning Bangalore",
-    "2D 3D house plans Bangalore",
-    "interior design Horamavu",
-    "modular kitchen Bangalore",
-    "independent house construction Bangalore",
+    "construction company in Bangalore",
+    "real estate developers Horamavu",
+    "residential property development Bangalore",
+    "apartment construction Bangalore",
+    "luxury villa construction Bangalore",
+    "architectural design and planning Bangalore",
+    "interior design Bangalore",
+    "project management construction Bangalore",
   ],
   openGraph: {
-    title: `${SITE.name} — ${SITE.tagline}`,
+    title: `${SITE.name} — Building Tomorrow. Developing Excellence.`,
     description:
-      "Modern residential construction, house planning, and bespoke interior design in Horamavu, Bangalore.",
+      "From architectural planning and residential construction to complete property development in Horamavu, Bangalore.",
     type: "website",
     locale: "en_IN",
     siteName: SITE.name,
@@ -65,9 +66,11 @@ export default function RootLayout({
     },
     areaServed: "Bangalore, Karnataka",
     serviceType: [
-      "House Design & Planning",
-      "House Construction",
+      "Residential Construction",
+      "Real Estate & Property Development",
+      "Architectural Design & Planning",
       "Interior Design",
+      "Project Management",
     ],
   };
 

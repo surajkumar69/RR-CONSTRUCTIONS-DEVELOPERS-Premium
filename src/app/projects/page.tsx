@@ -4,9 +4,9 @@ import { ProjectsGallery } from "@/components/ProjectsGallery";
 import { CtaBanner } from "@/components/CtaBanner";
 
 export const metadata: Metadata = {
-  title: "Projects Gallery",
+  title: "Projects & Concepts",
   description:
-    "Explore modern independent houses, residential buildings, living rooms, bedrooms, and modular kitchens by RR CONSTRUCTIONS & DEVELOPERS in Bangalore.",
+    "Explore sample residential developments, luxury villas, independent houses, apartment developments, commercial plazas, and interior concepts by RR CONSTRUCTIONS & DEVELOPERS.",
 };
 
 export default function ProjectsPage() {
@@ -14,21 +14,21 @@ export default function ProjectsPage() {
     <>
       <PageHeader
         eyebrow="Projects Portfolio"
-        title="Residential Architecture & Interior Craft"
-        description="Browse our curated showcase of modern independent houses, boutique residential buildings, living rooms, bedrooms, and contemporary modular kitchens."
+        title="Residential, Commercial & Interior Development Showcase"
+        description="Filter across our development categories, preview visuals in full screen, or open any concept page to explore architectural highlights and scope direction."
         currentPage="Projects"
       />
 
       <div className="py-16 sm:py-24 bg-white">
         <ProjectsGallery
-          heading="Explore Our Work"
-          subheading="Filter by category and click any project photograph to view it in full screen with project details."
+          heading="Explore Projects & Concepts"
+          subheading="Click any card for its dedicated detail page or use the expand icon for an instant full-screen preview."
         />
       </div>
 
       <CtaBanner
-        title="Inspired by a Design You Saw?"
-        description="Share the project style you like on WhatsApp and let's tailor a custom architectural plan for your Bangalore plot."
+        title="Planning a Similar Residential or Commercial Project?"
+        description="Share your vision or plot location with RR CONSTRUCTIONS & DEVELOPERS on WhatsApp for a tailored consultation."
       />
     </>
   );

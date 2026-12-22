@@ -2,7 +2,7 @@
 
 @theme inline {
   --color-navy: #092b5b;
-  --color-navy-dark: #061e40;
+  --color-navy-dark: #051936;
   --color-navy-light: #133c78;
   --color-slate-brand: #55565b;
   --color-surface: #f4f5f7;
@@ -30,7 +30,7 @@
   h3,
   h4 {
     font-family: var(--font-manrope), var(--font-inter), system-ui, sans-serif;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.025em;
   }
 
   :focus-visible {
@@ -47,23 +47,23 @@ dialog:modal {
 dialog::backdrop {
   overflow: hidden;
   overscroll-behavior: contain;
-  background-color: rgba(6, 30, 64, 0.88);
-  backdrop-filter: blur(6px);
+  background-color: rgba(5, 25, 54, 0.9);
+  backdrop-filter: blur(8px);
 }
 
-/* Subtle architectural dot/grid background for navy CTA band */
+/* Architectural hairline grids */
 .bg-arch-grid {
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
-  background-size: 48px 48px;
+    linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 56px 56px;
 }
 
 .bg-arch-grid-light {
   background-image:
-    linear-gradient(to right, rgba(9, 43, 91, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(9, 43, 91, 0.045) 1px, transparent 1px);
-  background-size: 48px 48px;
+    linear-gradient(to right, rgba(9, 43, 91, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(9, 43, 91, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
 }
 
 /* Accessible visually-hidden utility */
@@ -106,13 +106,40 @@ dialog::backdrop {
   gap: 0.375rem;
 }
 
-/* Subtle scroll-driven entry reveal (progressive enhancement) */
+/* Cinematic scroll-driven reveals & subtle parallax (progressive enhancement) */
 @media (prefers-reduced-motion: no-preference) {
+  @keyframes rr-hero-fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .hero-enter {
+    animation: rr-hero-fade-up 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .hero-enter-delay-1 {
+    animation: rr-hero-fade-up 750ms cubic-bezier(0.16, 1, 0.3, 1) 120ms both;
+  }
+
+  .hero-enter-delay-2 {
+    animation: rr-hero-fade-up 800ms cubic-bezier(0.16, 1, 0.3, 1) 240ms both;
+  }
+
+  .hero-enter-delay-3 {
+    animation: rr-hero-fade-up 850ms cubic-bezier(0.16, 1, 0.3, 1) 360ms both;
+  }
+
   @supports ((animation-timeline: view()) and (animation-range: entry)) {
     @keyframes rr-reveal-up {
       from {
-        opacity: 0.15;
-        transform: translateY(22px);
+        opacity: 0.12;
+        transform: translateY(26px);
       }
       to {
         opacity: 1;
@@ -123,31 +150,64 @@ dialog::backdrop {
     .reveal-on-scroll {
       animation: rr-reveal-up linear both;
       animation-timeline: view();
-      animation-range: entry 0% entry 30%;
+      animation-range: entry 0% entry 28%;
+    }
+
+    @keyframes rr-parallax-drift {
+      from {
+        transform: translateY(0%) scale(1.06);
+      }
+      to {
+        transform: translateY(12%) scale(1.06);
+      }
+    }
+
+    .hero-parallax-wrapper {
+      view-timeline: --hero-stage block;
+    }
+
+    .hero-parallax-media {
+      animation: rr-parallax-drift linear both;
+      animation-timeline: --hero-stage;
+      animation-range: exit-crossing 0% exit 100%;
+    }
+
+    @keyframes rr-media-parallax {
+      from {
+        transform: translateY(-4%) scale(1.08);
+      }
+      to {
+        transform: translateY(4%) scale(1.08);
+      }
+    }
+
+    .section-parallax-frame {
+      overflow: clip;
+      view-timeline: --media-frame block;
+    }
+
+    .section-parallax-media {
+      animation: rr-media-parallax linear both;
+      animation-timeline: --media-frame;
+      animation-range: entry 0% exit 100%;
     }
   }
-}
 
-/* Dialog smooth open fade */
-@media (prefers-reduced-motion: no-preference) {
   dialog[open] {
-    animation: rr-dialog-in 200ms cubic-bezier(0.16, 1, 0.3, 1);
+    animation: rr-dialog-in 220ms cubic-bezier(0.16, 1, 0.3, 1);
   }
 
   @keyframes rr-dialog-in {
     from {
       opacity: 0;
-      transform: translateY(10px) scale(0.98);
+      transform: translateY(12px) scale(0.98);
     }
     to {
       opacity: 1;
       transform: translateY(0) scale(1);
     }
   }
-}
 
-/* WhatsApp subtle pulse ring */
-@media (prefers-reduced-motion: no-preference) {
   @keyframes wa-soft-pulse {
     0% {
       box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45);

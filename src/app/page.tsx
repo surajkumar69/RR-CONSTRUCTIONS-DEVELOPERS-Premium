@@ -1,19 +1,18 @@
 import React from "react";
 import Link from "next/link";
-import Image from "next/image";
 import {
   ArrowRight,
-  Check,
+  Building2,
+  ClipboardCheck,
   Compass,
   HardHat,
-  Sofa,
+  Landmark,
   ShieldCheck,
-  Quote,
+  Sofa,
   MapPin,
 } from "lucide-react";
 import {
   SERVICES,
-  TESTIMONIALS,
   WHY_CHOOSE_US,
   WORK_PROCESS,
 } from "@/data/content";
@@ -22,85 +21,86 @@ import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { ProjectsGallery } from "@/components/ProjectsGallery";
 import { CtaBanner } from "@/components/CtaBanner";
 
-const SERVICE_ICONS = [Compass, HardHat, Sofa];
+const SERVICE_ICONS = [Building2, Landmark, Compass, Sofa, ClipboardCheck];
 
 export default function HomePage() {
   return (
     <>
-      {/* 1. PREMIUM ARCHITECTURAL HERO */}
-      <section className="relative overflow-hidden bg-navy-dark text-white">
-        <div className="absolute inset-0">
-          <Image
-            src="/images/hero-architecture.jpg"
-            alt="Luxury modern independent residential villa in Bangalore at twilight"
-            fill
-            priority
+      {/* 1. CINEMATIC FULL-WIDTH ARCHITECTURAL HERO WITH SUBTLE PARALLAX */}
+      <section className="hero-parallax-wrapper relative overflow-x-clip overflow-y-clip bg-navy-dark text-white">
+        <div className="absolute inset-0 overflow-hidden">
+          <img
+            src="/images/hero-development.jpg"
+            alt="Twilight architectural visualization of a modern residential tower and luxury villa development in Bangalore"
             fetchPriority="high"
-            sizes="100vw"
-            className="object-cover object-center lg:object-right"
-          />
-          {/* Deep architectural navy gradient scrim for crisp left-aligned typography */}
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-r from-[#061e40]/92 via-[#092b5b]/72 to-[#061e40]/20"
+            decoding="sync"
+            className="hero-parallax-media h-full w-full object-cover object-center lg:object-right"
           />
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-t from-[#061e40]/80 via-transparent to-[#061e40]/25"
+            className="absolute inset-0 bg-gradient-to-r from-[#051936]/94 via-[#092b5b]/74 to-[#051936]/18"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-t from-[#051936]/86 via-transparent to-[#051936]/22"
           />
         </div>
 
-        <div className="relative mx-auto flex min-h-[min(86vh,760px)] max-w-7xl flex-col justify-between px-5 pt-16 pb-12 sm:px-8 sm:pt-24 sm:pb-14">
-          <div className="max-w-2xl space-y-6 my-auto">
-            <div className="inline-flex items-center gap-2.5 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 backdrop-blur-sm">
-              <span className="h-2 w-2 rounded-full bg-[#25D366]" aria-hidden="true" />
+        <div className="relative mx-auto flex min-h-[min(86vh,780px)] max-w-7xl flex-col justify-between px-5 pt-16 pb-12 sm:px-8 sm:pt-24 sm:pb-14">
+          <div className="max-w-3xl space-y-6 my-auto">
+            <div className="hero-enter inline-flex items-center gap-2.5 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 backdrop-blur-sm">
+              <span
+                className="h-2 w-2 rounded-full bg-[#25D366]"
+                aria-hidden="true"
+              />
               <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white">
                 {SITE.tagline} • {SITE.shortLocation}
               </span>
             </div>
 
-            <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-[3.75rem] leading-[1.06]">
-              Building Your Dreams, Creating Your Future.
+            <h1 className="hero-enter-delay-1 text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-[4rem] leading-[1.05]">
+              Building Tomorrow. Developing Excellence.
             </h1>
 
-            <p className="max-w-xl text-base sm:text-lg text-white/85 leading-relaxed">
-              Thoughtful architectural house planning, dependable residential
-              construction, and refined modern interiors — crafted with precision
-              for families across Horamavu and Bangalore.
+            <p className="hero-enter-delay-2 max-w-2xl text-base sm:text-lg lg:text-[1.15rem] text-white/88 leading-relaxed">
+              From architectural planning and residential construction to
+              complete property development, RR CONSTRUCTIONS &amp; DEVELOPERS
+              transforms ideas into lasting structures.
             </p>
 
-            <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:items-center">
+            <div className="hero-enter-delay-3 flex flex-col gap-3 pt-3 sm:flex-row sm:items-center">
+              <Link
+                href="/projects"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-white px-7 py-4 text-sm font-bold text-navy shadow-[0_12px_32px_rgba(0,0,0,0.28)] transition-all duration-200 hover:bg-surface hover:-translate-y-0.5 active:scale-[0.98]"
+              >
+                <span>Explore Our Projects</span>
+                <ArrowRight className="h-4 w-4" />
+              </Link>
               <a
                 href={SITE.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2.5 rounded-md bg-[#25D366] px-7 py-4 text-sm font-bold text-[#062112] shadow-[0_10px_28px_rgba(0,0,0,0.28)] transition-all duration-200 hover:bg-[#2be06f] hover:-translate-y-0.5 active:scale-[0.98]"
+                className="inline-flex items-center justify-center gap-2.5 rounded-md bg-[#25D366] px-7 py-4 text-sm font-bold text-[#062112] shadow-[0_12px_32px_rgba(0,0,0,0.25)] transition-all duration-200 hover:bg-[#2be06f] hover:-translate-y-0.5 active:scale-[0.98]"
               >
                 <WhatsAppIcon className="h-5 w-5" />
                 <span>WhatsApp Enquiry</span>
               </a>
-              <Link
-                href="/projects"
-                className="inline-flex items-center justify-center gap-2 rounded-md border border-white/35 bg-white/10 px-6 py-4 text-sm font-semibold text-white backdrop-blur-sm transition-all duration-200 hover:bg-white/20 hover:border-white/60"
-              >
-                <span>View Projects</span>
-                <ArrowRight className="h-4 w-4" />
-              </Link>
             </div>
           </div>
 
-          {/* Architectural Pillar Strip */}
-          <div className="mt-12 grid gap-4 border-t border-white/20 pt-7 sm:grid-cols-3">
+          {/* Core Capabilities Strip */}
+          <div className="mt-14 grid gap-5 border-t border-white/20 pt-7 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              { label: "01 — Plan", value: "2D Floor Plans & 3D Elevation" },
-              { label: "02 — Build", value: "End-to-End House Construction" },
-              { label: "03 — Grow", value: "Complete Modern Home Interiors" },
+              { label: "Residential", value: "Houses, Villas & Apartments" },
+              { label: "Development", value: "Land, Layouts & Infrastructure" },
+              { label: "Architecture", value: "2D Plans, 3D Elevations & Interiors" },
+              { label: "Execution", value: "Site Supervision & Management" },
             ].map((item) => (
               <div key={item.label} className="space-y-1">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/65">
                   {item.label}
                 </p>
-                <p className="text-sm sm:text-base font-semibold text-white">
+                <p className="text-sm sm:text-[15px] font-semibold text-white">
                   {item.value}
                 </p>
               </div>
@@ -109,76 +109,85 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 2. STUDIO INTRODUCTION / ABOUT PREVIEW */}
-      <section className="py-20 sm:py-24 bg-white">
+      {/* 2. EXECUTIVE COMPANY POSITIONING */}
+      <section className="py-20 sm:py-28 bg-white">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-6 reveal-on-scroll">
               <div className="relative">
-                <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-surface shadow-[0_20px_50px_rgba(9,43,91,0.12)]">
-                  <Image
+                <div className="section-parallax-frame relative aspect-[4/3] overflow-hidden rounded-2xl bg-surface shadow-[0_24px_60px_rgba(9,43,91,0.14)]">
+                  <img
                     src="/images/about-architecture.jpg"
-                    alt="Completed modern independent residence in Bangalore with crisp concrete and wood louvers"
-                    fill
+                    alt="Contemporary residential architectural visualization in Bangalore (illustrative visual)"
                     loading="lazy"
-                    sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-cover"
+                    decoding="async"
+                    className="section-parallax-media h-full w-full object-cover"
                   />
                 </div>
-                <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-right-6 rounded-xl bg-navy px-6 py-5 text-white shadow-xl max-w-[260px]">
-                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-white/75">
+                <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-right-6 rounded-xl bg-navy px-6 py-5 text-white shadow-2xl max-w-[290px]">
+                  <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-white/75">
                     <MapPin className="h-3.5 w-3.5 text-[#25D366]" />
                     <span>{SITE.shortLocation}</span>
                   </div>
                   <p className="mt-1.5 text-sm font-semibold leading-snug">
-                    Serving homeowners across Horamavu &amp; Bangalore with
-                    clarity and craftsmanship.
+                    Architecture, construction, and property development shaped
+                    around lasting urban quality.
                   </p>
                 </div>
               </div>
             </div>
 
             <div className="lg:col-span-6 space-y-6 reveal-on-scroll">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-navy">
-                About Our Practice
+              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-navy">
+                {SITE.name}
               </p>
-              <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl leading-[1.15]">
-                Precision Planning. Dependable Construction. Lasting Homes.
+              <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl lg:text-[2.65rem] leading-[1.12]">
+                Shaping Residential &amp; Development Projects Across Bangalore
               </h2>
               <p className="text-base text-slate-brand leading-relaxed">
-                At <strong className="text-navy">{SITE.name}</strong>, we bring
-                architectural thinking, disciplined engineering, and interior
-                refinement together under one roof. Every home we design and
-                build in Bangalore is shaped around practical family living,
-                natural light, and enduring structural quality.
+                Based in Horamavu, Bangalore,{" "}
+                <strong className="text-navy">{SITE.name}</strong> approaches
+                every brief—whether an independent duplex, a luxury villa, a
+                multi-storey apartment building, or a broader property
+                development—with architectural clarity, structural discipline,
+                and coordinated project management.
+              </p>
+              <p className="text-base text-slate-brand leading-relaxed">
+                Our goal is straightforward: thoughtful planning before work
+                begins, reliable execution on site, and refined spaces designed
+                to stand the test of time.
               </p>
 
-              <ul className="grid gap-3 pt-1 sm:grid-cols-2">
+              <div className="grid grid-cols-3 gap-4 border-y border-line py-5">
                 {[
-                  "Modern Bangalore-style elevations",
-                  "Clear 2D & 3D planning approval",
-                  "Quality-checked materials & curing",
-                  "Turnkey interior finishing solutions",
-                ].map((point) => (
-                  <li
-                    key={point}
-                    className="flex items-start gap-2.5 text-sm font-medium text-navy"
-                  >
-                    <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-navy/8 text-navy">
-                      <Check className="h-3 w-3 stroke-[2.5]" />
-                    </span>
-                    <span>{point}</span>
-                  </li>
+                  { word: "BUILD", sub: "Quality Execution" },
+                  { word: "PLAN", sub: "Smart Architecture" },
+                  { word: "GROW", sub: "Lasting Value" },
+                ].map((pillar) => (
+                  <div key={pillar.word}>
+                    <p className="font-display text-lg sm:text-xl font-extrabold tracking-[0.06em] text-navy">
+                      {pillar.word}
+                    </p>
+                    <p className="text-xs text-slate-brand mt-0.5">
+                      {pillar.sub}
+                    </p>
+                  </div>
                 ))}
-              </ul>
+              </div>
 
-              <div className="pt-3">
+              <div className="flex flex-wrap gap-3 pt-1">
                 <Link
                   href="/about"
-                  className="inline-flex items-center gap-2 rounded-md border border-navy px-6 py-3 text-sm font-semibold text-navy transition-all duration-200 hover:bg-navy hover:text-white"
+                  className="inline-flex items-center gap-2 rounded-md bg-navy px-6 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-navy-light shadow-sm"
                 >
-                  <span>Discover About Us</span>
+                  <span>About Our Company</span>
                   <ArrowRight className="h-4 w-4" />
+                </Link>
+                <Link
+                  href="/services"
+                  className="inline-flex items-center gap-2 rounded-md border border-navy/30 px-6 py-3.5 text-sm font-semibold text-navy transition-colors hover:border-navy hover:bg-surface"
+                >
+                  <span>Explore Capabilities</span>
                 </Link>
               </div>
             </div>
@@ -186,83 +195,99 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3. OUR SERVICES */}
-      <section className="py-20 sm:py-24 bg-surface border-y border-line/70">
+      {/* 3. EXPANDED 5-DIVISION SERVICES & CAPABILITIES */}
+      <section className="py-20 sm:py-28 bg-surface border-y border-line/70">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between mb-12">
             <div className="max-w-2xl space-y-3">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-navy">
-                Our Services
+              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-navy">
+                Our Divisions
               </p>
-              <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
-                Comprehensive Residential Solutions
+              <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl lg:text-[2.6rem] leading-[1.12]">
+                Complete Construction &amp; Development Capabilities
               </h2>
               <p className="text-base text-slate-brand leading-relaxed">
-                From the first floor-plan sketch to final modular kitchen
-                handover, we manage every stage with architectural discipline.
+                Integrated solutions spanning residential construction, real
+                estate &amp; layout development, architectural design, interior
+                execution, and project management.
               </p>
             </div>
             <Link
               href="/services"
-              className="inline-flex shrink-0 items-center gap-2 self-start lg:self-auto text-sm font-semibold text-navy underline underline-offset-4 decoration-navy/30 hover:decoration-navy"
+              className="inline-flex shrink-0 items-center gap-2 self-start lg:self-auto text-sm font-bold text-navy underline underline-offset-4 decoration-navy/35 hover:decoration-navy"
             >
-              <span>View All Services</span>
+              <span>View Detailed Services</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
 
-          <div className="grid gap-8 lg:grid-cols-3">
+          <div className="grid gap-7 md:grid-cols-2 lg:grid-cols-6">
             {SERVICES.map((service, idx) => {
-              const Icon = SERVICE_ICONS[idx] ?? Compass;
+              const Icon = SERVICE_ICONS[idx] ?? HardHat;
+              const isWide = idx < 2;
               return (
                 <article
                   key={service.id}
-                  className="group reveal-on-scroll flex flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-[0_4px_20px_rgba(9,43,91,0.04)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(9,43,91,0.1)]"
+                  className={`group reveal-on-scroll flex flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-[0_4px_20px_rgba(9,43,91,0.04)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_20px_44px_rgba(9,43,91,0.11)] ${
+                    isWide ? "lg:col-span-3" : "lg:col-span-2"
+                  }`}
                 >
-                  <div className="relative aspect-[4/3] overflow-hidden bg-surface">
-                    <Image
+                  <div
+                    className={`relative overflow-hidden bg-surface ${
+                      isWide ? "aspect-[16/10]" : "aspect-[4/3]"
+                    }`}
+                  >
+                    <img
                       src={service.image}
                       alt={service.imageAlt}
-                      fill
                       loading="lazy"
-                      sizes="(max-width: 1024px) 100vw, 33vw"
-                      className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                      decoding="async"
+                      className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                     />
-                    <span className="absolute top-4 left-4 inline-flex items-center gap-2 rounded-md bg-white/95 px-3 py-1.5 text-xs font-bold tracking-[0.14em] text-navy shadow-sm">
+                    <span className="absolute top-4 left-4 inline-flex items-center gap-2 rounded-md bg-white/95 backdrop-blur-sm px-3 py-1.5 text-xs font-bold tracking-[0.14em] text-navy shadow-sm">
                       <Icon className="h-3.5 w-3.5" />
                       <span>{service.number}</span>
                     </span>
                   </div>
 
                   <div className="flex flex-1 flex-col p-6 sm:p-7">
-                    <h3 className="text-xl font-bold text-navy">
+                    <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-brand">
+                      {service.tagline}
+                    </p>
+                    <h3 className="mt-1.5 text-xl sm:text-[1.35rem] font-bold text-navy leading-snug">
                       {service.title}
                     </h3>
                     <p className="mt-2.5 text-sm text-slate-brand leading-relaxed">
                       {service.shortDescription}
                     </p>
 
-                    <ul className="mt-5 space-y-2 border-t border-line/80 pt-5 flex-1">
-                      {service.highlights.map((item) => (
-                        <li
-                          key={item}
-                          className="flex items-center gap-2.5 text-sm text-[#2c313a]"
-                        >
-                          <span
-                            aria-hidden="true"
-                            className="h-1.5 w-1.5 rounded-full bg-navy shrink-0"
-                          />
-                          <span>{item}</span>
-                        </li>
-                      ))}
+                    <ul
+                      className={`mt-5 gap-x-4 gap-y-2 border-t border-line/80 pt-5 flex-1 ${
+                        isWide ? "grid sm:grid-cols-2" : "space-y-2"
+                      }`}
+                    >
+                      {service.highlights
+                        .slice(0, isWide ? 6 : 4)
+                        .map((item) => (
+                          <li
+                            key={item}
+                            className="flex items-start gap-2 text-sm text-[#2c313a]"
+                          >
+                            <span
+                              aria-hidden="true"
+                              className="mt-2 h-1.5 w-1.5 rounded-full bg-navy shrink-0"
+                            />
+                            <span>{item}</span>
+                          </li>
+                        ))}
                     </ul>
 
                     <div className="mt-6 pt-2">
                       <Link
                         href={`/services#${service.slug}`}
-                        className="inline-flex items-center gap-2 text-sm font-semibold text-navy transition-colors group-hover:text-navy-light"
+                        className="inline-flex items-center gap-2 text-sm font-bold text-navy transition-colors group-hover:text-navy-light"
                       >
-                        <span>Explore Details</span>
+                        <span>Explore Division</span>
                         <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                       </Link>
                     </div>
@@ -274,34 +299,41 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4. WHY CHOOSE US */}
-      <section className="py-20 sm:py-24 bg-white">
+      {/* 4. PROJECT PORTFOLIO SHOWCASE */}
+      <div className="py-20 sm:py-28 bg-white">
+        <ProjectsGallery showViewAllLink featuredOnly />
+      </div>
+
+      {/* 5. WHY CHOOSE US (7 REQUESTED PILLARS, ZERO INVENTED CLAIMS) */}
+      <section className="py-20 sm:py-28 bg-surface border-y border-line/70 bg-arch-grid-light">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
-            <div className="lg:col-span-4 space-y-4 lg:sticky lg:top-28">
-              <div className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-navy/8 text-navy">
+            <div className="lg:col-span-4 space-y-4 lg:sticky lg:top-32">
+              <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-navy text-white shadow-sm">
                 <ShieldCheck className="h-6 w-6" />
               </div>
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-navy">
+              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-navy">
                 Why Choose Us
               </p>
-              <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl leading-[1.15]">
-                Built on Trust, Clarity &amp; Engineering Discipline
+              <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl leading-[1.12]">
+                Built Around Precision, Reliability &amp; Accountability
               </h2>
               <p className="text-sm sm:text-base text-slate-brand leading-relaxed">
-                Building a home is a once-in-a-lifetime investment. We focus on
-                transparent communication, proper site supervision, and enduring
-                materials so your home stands strong for generations.
+                Every residence, layout, or commercial build deserves steady
+                planning, transparent coordination, and uncompromising attention
+                to detail from concept through handover.
               </p>
             </div>
 
             <div className="lg:col-span-8 grid gap-5 sm:grid-cols-2">
-              {WHY_CHOOSE_US.map((reason) => (
+              {WHY_CHOOSE_US.map((reason, idx) => (
                 <div
                   key={reason.number}
-                  className="reveal-on-scroll rounded-xl border border-line bg-surface/60 p-6 sm:p-7 transition-colors hover:bg-white hover:border-navy/30 hover:shadow-[0_10px_28px_rgba(9,43,91,0.06)]"
+                  className={`reveal-on-scroll rounded-2xl border border-line bg-white p-6 sm:p-7 shadow-[0_2px_14px_rgba(9,43,91,0.04)] transition-all duration-200 hover:border-navy/35 hover:shadow-[0_14px_34px_rgba(9,43,91,0.08)] ${
+                    idx === WHY_CHOOSE_US.length - 1 ? "sm:col-span-2" : ""
+                  }`}
                 >
-                  <span className="font-display text-xs font-extrabold tracking-[0.18em] text-navy/60">
+                  <span className="font-display text-xs font-extrabold tracking-[0.2em] text-navy/60">
                     {reason.number}
                   </span>
                   <h3 className="mt-2.5 text-lg font-bold text-navy">
@@ -317,24 +349,19 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. FEATURED PROJECTS GALLERY */}
-      <div className="py-20 sm:py-24 bg-surface border-y border-line/70">
-        <ProjectsGallery showViewAllLink />
-      </div>
-
-      {/* 6. OUR WORK PROCESS */}
-      <section className="py-20 sm:py-24 bg-white">
+      {/* 6. DEVELOPMENT & EXECUTION WORKFLOW */}
+      <section className="py-20 sm:py-28 bg-white">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="max-w-2xl space-y-3 mb-14">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-navy">
-              Our Work Process
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-navy">
+              Our Process
             </p>
-            <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
-              From First Conversation to Key Handover
+            <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl leading-[1.12]">
+              A Structured Path From Concept to Completion
             </h2>
             <p className="text-base text-slate-brand leading-relaxed">
-              A structured five-stage workflow keeps your design, construction,
-              and interiors predictable, coordinated, and stress-free.
+              Clear phases align design decisions, structural execution,
+              finishing standards, and stakeholder progress reviews.
             </p>
           </div>
 
@@ -342,7 +369,7 @@ export default function HomePage() {
             {WORK_PROCESS.map((item) => (
               <li
                 key={item.step}
-                className="reveal-on-scroll relative flex flex-col justify-between rounded-xl border border-line bg-white p-6 transition-all duration-200 hover:border-navy/40 hover:shadow-[0_10px_28px_rgba(9,43,91,0.06)]"
+                className="reveal-on-scroll relative flex flex-col justify-between rounded-xl border border-line bg-surface/50 p-6 transition-all duration-200 hover:bg-white hover:border-navy/40 hover:shadow-[0_12px_30px_rgba(9,43,91,0.07)]"
               >
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
@@ -367,52 +394,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. CUSTOMER TESTIMONIALS */}
-      <section className="py-20 sm:py-24 bg-surface border-t border-line/70 bg-arch-grid-light">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <div className="max-w-2xl space-y-3 mb-12">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-navy">
-              Client Voices
-            </p>
-            <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
-              What Homeowners Appreciate Most
-            </h2>
-            <p className="text-base text-slate-brand leading-relaxed">
-              Every project is built on clear communication, thoughtful space
-              planning, and finish quality families enjoy every day.
-            </p>
-          </div>
-
-          <div className="grid gap-7 md:grid-cols-3">
-            {TESTIMONIALS.map((t) => (
-              <figure
-                key={t.name}
-                className="reveal-on-scroll flex flex-col justify-between rounded-2xl border border-line bg-white p-7 shadow-[0_4px_20px_rgba(9,43,91,0.04)]"
-              >
-                <div className="space-y-4">
-                  <Quote
-                    className="h-7 w-7 text-navy/20"
-                    aria-hidden="true"
-                  />
-                  <blockquote className="text-sm sm:text-[15px] leading-relaxed text-[#2c313a]">
-                    &ldquo;{t.quote}&rdquo;
-                  </blockquote>
-                </div>
-
-                <figcaption className="mt-6 border-t border-line/80 pt-4">
-                  <p className="text-sm font-bold text-navy">{t.name}</p>
-                  <p className="text-xs text-slate-brand mt-0.5">
-                    {t.project} • {t.location}
-                  </p>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 8. STRONG FINAL ENQUIRY CTA */}
-      <CtaBanner />
+      {/* 7. FINAL ENQUIRY CTA */}
+      <CtaBanner
+        title="Ready to Plan Your Next Construction or Development Project?"
+        description="Connect with RR CONSTRUCTIONS & DEVELOPERS in Horamavu, Bangalore on WhatsApp to discuss residential construction, architectural planning, property development, or interiors."
+      />
     </>
   );
 }

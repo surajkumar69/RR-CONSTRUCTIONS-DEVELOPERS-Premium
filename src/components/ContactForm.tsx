@@ -354,13 +354,19 @@ export function ContactForm() {
             <option value="" disabled>
               Select a service
             </option>
-            <option value="House Design & Planning">
-              House Design &amp; Planning
+            <option value="Residential Construction">
+              Residential Construction
             </option>
-            <option value="House Construction">House Construction</option>
+            <option value="Real Estate & Property Development">
+              Real Estate &amp; Property Development
+            </option>
+            <option value="Architectural Design & Planning">
+              Architectural Design &amp; Planning
+            </option>
             <option value="Interior Design">Interior Design</option>
-            <option value="Complete Design, Build & Interiors">
-              Complete Design, Build &amp; Interiors
+            <option value="Project Management">Project Management</option>
+            <option value="End-to-End Development & Construction">
+              End-to-End Development &amp; Construction
             </option>
           </select>
           <p id="enquiry-service-error" className="field-error">
